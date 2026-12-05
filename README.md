@@ -2,7 +2,7 @@
 
 > Pickles, jams, titaura and spreads from home kitchens across Nepal, sold through one storefront. Makers cook, **Swaad** handles payments, quality and delivery, and customers see exactly who made what they buy. Since 2020.
 
-**Live demo:** _add your Render link here after deploying_ (use the one-click demo logins below)
+**Live demo:** https://swaad-woro.onrender.com/
 
 **Personal project by Dinisha Gnyawali.** Full-stack e-commerce platform with three roles (customer, seller, admin), a real payment flow (eSewa ePay v2), a 25% / 75% revenue split, business-intelligence dashboards, and a QA suite of **147 automated tests plus a 46-request Postman API collection**.
 
