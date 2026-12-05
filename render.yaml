@@ -21,6 +21,6 @@ services:
       - key: CONTACT_ADDRESS
         value: "Near Kantipur Academy, Chauthe, Pokhara-14, Kaski, Nepal"
       - key: CONTACT_LAT
-        value: "28.2405"           # change to your exact pin (see the map steps)
+        value: "28.1882496"           # change to your exact pin (see the map steps)
       - key: CONTACT_LNG
-        value: "83.9905"
+        value: "84.0242201"
