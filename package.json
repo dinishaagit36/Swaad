@@ -1,0 +1,20 @@
+{
+  "name": "swaad",
+  "version": "2.0.0",
+  "description": "Swaad: a B2B2C marketplace for homemade Nepali pickles, jams, titaura and spreads. Full-stack (Node + SQLite), eSewa payments, seller and admin dashboards, BI analytics.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "demo": "node server/index.js --demo",
+    "seed:demo": "node server/seed-demo.js",
+    "sync:products": "node scripts/sync-products.js",
+    "db:reset": "node server/db.js --reset",
+    "db:query": "node scripts/db-query.js",
+    "test": "node --test test/*.test.js",
+    "test:unit": "node --test test/unit.test.js",
+    "test:api": "node --test test/api.test.js test/security.test.js test/business.test.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "MIT"
+}

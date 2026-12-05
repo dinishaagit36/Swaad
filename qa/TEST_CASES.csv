@@ -1,0 +1,244 @@
+ID,Requirement,Type,Area,Test case,Priority,Where,Execution,Result,Last run
+TC-001,R10,Unit,"commission split (25% to Swaad, 75% to seller)",exact split on round numbers,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-002,R10,Unit,"commission split (25% to Swaad, 75% to seller)",commission + seller always equals the line total (no lost rupees),High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-003,R10,Unit,"commission split (25% to Swaad, 75% to seller)",rounds commission to whole rupees,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-004,R10,Unit,"commission split (25% to Swaad, 75% to seller)",0% and custom rates work,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-005,R10,Unit,"commission split (25% to Swaad, 75% to seller)",default rate comes from config,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-006,R09,Unit,eSewa signature,"buildForm signs total_amount, transaction_uuid, product_code",High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-007,R09,Unit,eSewa signature,matches the worked example in eSewa documentation format,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-008,R09,Unit,eSewa signature,verifyCallback accepts a genuine response,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-009,R09,Unit,eSewa signature,verifyCallback rejects tampered amount,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-010,R09,Unit,eSewa signature,verifyCallback rejects garbage,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-011,R08,Unit,geography and delivery rules,all 77 districts in 7 provinces,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-012,R08,Unit,geography and delivery rules,zones,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-013,R08,Unit,geography and delivery rules,delivery fee by zone and free above threshold,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-014,R08,Unit,geography and delivery rules,earliest delivery date is later for far districts,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-015,R08,Unit,geography and delivery rules,inNepal bounding box,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-016,R08,Unit,map link parser,"google @lat,lng link",High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-017,R08,Unit,map link parser,"google ?q=lat,lng link",High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-018,R08,Unit,map link parser,google data !3d!4d link,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-019,R08,Unit,map link parser,openstreetmap link,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-020,R08,Unit,map link parser,"plain ""lat,lng""",High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-021,R08,Unit,map link parser,empty input returns null,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-022,R08,Unit,map link parser,"rejects short links, non-map hosts, http, javascript:, and out-of-Nepal points",High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-023,R18,Unit,image upload validation,accepts a real PNG,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-024,R18,Unit,image upload validation,rejects a file whose bytes are not an image even if labelled image/png,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-025,R18,Unit,image upload validation,rejects other formats and oversize files,High,test/unit.test.js,Automated,PASS,2026-11-26
+TC-026,R01,API / functional,catalogue (public),lists the 52 seeded products with seller names and computed rating,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-027,R01,API / functional,catalogue (public),category cover images and counts,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-028,R01,API / functional,catalogue (public),"filter by category, search, sort by price, veg only",Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-029,R01,API / functional,catalogue (public),product detail includes maker info; unknown id is 404,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-030,R01,API / functional,catalogue (public),public maker list hides private business data,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-031,R01,API / functional,catalogue (public),"config, geography and delivery window endpoints",Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-032,R05,API / functional,registration and login,registers a customer and starts a session,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-033,R05,API / functional,registration and login,rejects duplicate phone and duplicate email,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-034,R05,API / functional,registration and login,validates fields with clear messages,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-035,R05,API / functional,registration and login,wrong password and unknown phone give the same message,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-036,R05,API / functional,registration and login,logout ends the session,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-037,R05,API / functional,registration and login,"seller application needs PAN (9 digits), registration number and payout details; starts as pending",Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-038,R07,API / functional,profile,update personal details including address and map link,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-039,R07,API / functional,profile,rejects a phone already used by another account,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-040,R07,API / functional,profile,change password requires the current one and invalidates other sessions,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-041,R07,API / functional,profile,profile photo upload works for the owner and rejects fake images,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-042,R03,API / functional,cart and favourites,cart requires login,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-043,R03,API / functional,cart and favourites,"add, update, remove items and totals follow the rules",Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-044,R03,API / functional,cart and favourites,cannot add more than stock; unknown product is 404,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-045,R03,API / functional,cart and favourites,delivery fee in the cart follows the district,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-046,R03,API / functional,cart and favourites,favourite toggles on and off and lists the product,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-047,R03,API / functional,cart and favourites,product like / dislike toggles and counts,Medium,test/api.test.js,Automated,PASS,2026-11-26
+TC-048,R08,API / functional,delivery form validation,rejects each invalid field with a helpful message,High,test/api.test.js,Automated,PASS,2026-11-26
+TC-049,R08,API / functional,delivery form validation,far districts need a later delivery date than Pokhara,High,test/api.test.js,Automated,PASS,2026-11-26
+TC-050,R08,API / functional,delivery form validation,empty cart cannot be ordered,High,test/api.test.js,Automated,PASS,2026-11-26
+TC-051,R08,API / functional,delivery form validation,"a valid order stores location, gift note, contactless flag and map link",High,test/api.test.js,Automated,PASS,2026-11-26
+TC-052,R08,API / functional,delivery form validation,"""save address"" updates the profile for next time",High,test/api.test.js,Automated,PASS,2026-11-26
+TC-053,R10,API / business rule,B2B2C money split on a cash-on-delivery order,"25% of every line goes to Swaad, 75% to the seller, and the totals add up",High,test/business.test.js,Automated,PASS,2026-11-26
+TC-054,R10,API / business rule,B2B2C money split on a cash-on-delivery order,the customer never sees the commission split,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-055,R10,API / business rule,B2B2C money split on a cash-on-delivery order,stock was reduced; delivery fee is Pokhara rate,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-056,R10,API / business rule,B2B2C money split on a cash-on-delivery order,a seller sees only their own lines and no customer contact details,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-057,R10,API / business rule,B2B2C money split on a cash-on-delivery order,"both makers and the admin got ""new order"" notifications; the customer got a receipt",High,test/business.test.js,Automated,PASS,2026-11-26
+TC-058,R10,API / business rule,B2B2C money split on a cash-on-delivery order,admin cannot dispatch until every maker has packed (override exists),High,test/business.test.js,Automated,PASS,2026-11-26
+TC-059,R10,API / business rule,B2B2C money split on a cash-on-delivery order,makers accept then pack; cannot go backwards; cannot touch another maker's line,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-060,R10,API / business rule,B2B2C money split on a cash-on-delivery order,status can only move forward; delivered COD order becomes paid and earnings become available,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-061,R10,API / business rule,B2B2C money split on a cash-on-delivery order,"customer was notified at each stage, including out-for-delivery and delivered",High,test/business.test.js,Automated,PASS,2026-11-26
+TC-062,R10,API / business rule,B2B2C money split on a cash-on-delivery order,"payout settles exactly what is available, once, with a reference and a notification",High,test/business.test.js,Automated,PASS,2026-11-26
+TC-063,R10,API / business rule,B2B2C money split on a cash-on-delivery order,Swaad platform revenue = commission + delivery fees,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-064,R09,API / business rule,eSewa payment lifecycle,creating an eSewa order holds stock but waits for payment and does not alert makers yet,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-065,R09,API / business rule,eSewa payment lifecycle,admin cannot progress an unpaid eSewa order,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-066,R09,API / business rule,eSewa payment lifecycle,built-in gateway page rejects a forged request and shows the amount for a valid one,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-067,R09,API / business rule,eSewa payment lifecycle,the gateway decision redirects back to Swaad with a signed result,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-068,R09,API / business rule,eSewa payment lifecycle,a tampered amount is rejected and the order stays unpaid,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-069,R09,API / business rule,eSewa payment lifecycle,a correctly signed but wrong amount is also refused,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-070,R09,API / business rule,eSewa payment lifecycle,"retry creates a fresh transaction id, and a genuine payment confirms the order",High,test/business.test.js,Automated,PASS,2026-11-26
+TC-071,R09,API / business rule,eSewa payment lifecycle,replaying the same callback is harmless (idempotent) and makers are alerted exactly once,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-072,R09,API / business rule,eSewa payment lifecycle,cancelling a paid order restocks the items and marks the payment refunded,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-073,R09,API / business rule,eSewa payment lifecycle,unpaid eSewa orders expire and release stock,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-074,R09,API / business rule,eSewa payment lifecycle,a payment that arrives after the order was cancelled does not revive it,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-075,R09,API / business rule,eSewa payment lifecycle,free delivery above Rs. 1500,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-076,R04,API / business rule,"reviews: only real buyers, on the right product, with maker/team replies",cannot review a product you have not received,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-077,R04,API / business rule,"reviews: only real buyers, on the right product, with maker/team replies","a buyer whose order was delivered can review once, and it shows as verified",Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-078,R04,API / business rule,"reviews: only real buyers, on the right product, with maker/team replies",rating must be 1-5; short text rejected; admins and makers cannot post top-level reviews,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-079,R04,API / business rule,"reviews: only real buyers, on the right product, with maker/team replies","only the maker of that product, the Swaad team or the reviewer can reply; badges are shown",Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-080,R04,API / business rule,"reviews: only real buyers, on the right product, with maker/team replies",reviewers can edit their own review but nobody else's; votes toggle,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-081,R04,API / business rule,"reviews: only real buyers, on the right product, with maker/team replies",the account hub lists my reviews and purchases,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-082,R17,API / business rule,privacy: what admins can and cannot see or change,admin user list and detail never include password hashes,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-083,R17,API / business rule,privacy: what admins can and cannot see or change,"admin seller view hides payout account numbers, but shows PAN and registration for compliance",High,test/business.test.js,Automated,PASS,2026-11-26
+TC-084,R17,API / business rule,privacy: what admins can and cannot see or change,"admin cannot change a seller's payout account or anyone's photo, even by sending the fields",High,test/business.test.js,Automated,PASS,2026-11-26
+TC-085,R17,API / business rule,privacy: what admins can and cannot see or change,admin can edit a customer's details and the edit is recorded in the audit log,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-086,R17,API / business rule,privacy: what admins can and cannot see or change,the seller is the only one who can see their own payout account,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-087,R17,API / business rule,privacy: what admins can and cannot see or change,admin can block a user: login stops and sessions end; unblock restores,High,test/business.test.js,Automated,PASS,2026-11-26
+TC-088,R13,API / business rule,seller tools,"seller edits own product, toggles stock; customers can no longer add an out-of-stock item",Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-089,R13,API / business rule,seller tools,a seller cannot edit another seller's product,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-090,R13,API / business rule,seller tools,seller can add a product and hide it (soft delete keeps order history),Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-091,R13,API / business rule,seller tools,seller can edit business and personal details,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-092,R13,API / business rule,seller tools,seller overview numbers are consistent with earnings,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-093,R16,API / business rule,"testimonials: public read, admin-only edit, dated from the 2020 launch",public list is newest first and every entry is dated on or after the 2020 launch,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-094,R16,API / business rule,"testimonials: public read, admin-only edit, dated from the 2020 launch","only admin can create, edit and delete",Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-095,R16,API / business rule,"testimonials: public read, admin-only edit, dated from the 2020 launch",dates before the 2020 launch or in the future are refused,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-096,R12,API / business rule,notifications,"mark one / all as read, and users cannot read each other's",Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-097,R12,API / business rule,notifications,admin announcements reach the chosen audience,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-098,R15,API / business rule,BI dashboard,KPIs reconcile with the orders table,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-099,R15,API / business rule,BI dashboard,only admins can open it,Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-100,R15,API / business rule,BI dashboard,"period selector accepts 7, 30 and 90 days and ignores anything else",Medium,test/business.test.js,Automated,PASS,2026-11-26
+TC-101,R18,Security,authorisation matrix: every protected route rejects the wrong role,"anonymous visitors get 401 on admin, seller and account routes",High,test/security.test.js,Automated,PASS,2026-11-26
+TC-102,R18,Security,authorisation matrix: every protected route rejects the wrong role,customers get 403 on admin and seller routes,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-103,R18,Security,authorisation matrix: every protected route rejects the wrong role,sellers get 403 on admin routes,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-104,R18,Security,authorisation matrix: every protected route rejects the wrong role,admins and sellers cannot place orders or fill a shopping cart,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-105,R18,Security,privilege escalation,cannot register as admin by passing role=admin,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-106,R18,Security,privilege escalation,cannot make yourself admin or seller through the profile endpoint,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-107,R18,Security,privilege escalation,a seller cannot raise their own commission rate or approve themselves,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-108,R18,Security,IDOR: users cannot read or change each other's data,"another customer gets 404 for someone else's order, cancel and pay",High,test/security.test.js,Automated,PASS,2026-11-26
+TC-109,R18,Security,IDOR: users cannot read or change each other's data,makers cannot open a customer order directly,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-110,R18,Security,IDOR: users cannot read or change each other's data,cart lines are per-user,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-111,R18,Security,IDOR: users cannot read or change each other's data,admin can open any order (needed for dispatch),High,test/security.test.js,Automated,PASS,2026-11-26
+TC-112,R18,Security,injection and malicious input,SQL injection in search and filters is treated as plain text,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-113,R18,Security,injection and malicious input,SQL injection in login does not bypass authentication,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-114,R18,Security,injection and malicious input,script tags in reviews and names are stored as inert text (the client escapes on render),High,test/security.test.js,Automated,PASS,2026-11-26
+TC-115,R18,Security,injection and malicious input,map links must be https Google/OSM; javascript: and data: URLs are refused,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-116,R18,Security,injection and malicious input,invalid JSON and wrong content-type are rejected cleanly,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-117,R18,Security,injection and malicious input,oversized request bodies are refused,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-118,R18,Security,uploads,SVG (script-capable) and HTML disguised as images are refused,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-119,R18,Security,uploads,uploaded files get random server-chosen names and cannot escape the upload folder,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-120,R18,Security,uploads,"product image path must be an asset or an upload, not an arbitrary URL",High,test/security.test.js,Automated,PASS,2026-11-26
+TC-121,R18,Security,static files and headers,"path traversal cannot read source, database or env files",High,test/security.test.js,Automated,PASS,2026-11-26
+TC-122,R18,Security,static files and headers,data directory and server code are not served,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-123,R18,Security,static files and headers,security headers are set on pages and API responses,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-124,R18,Security,static files and headers,API responses are never cached,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-125,R18,Security,static files and headers,session cookie is HttpOnly and SameSite=Lax,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-126,R18,Security,static files and headers,unknown API route is 404 JSON and wrong method is 405,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-127,R18,Security,passwords and sessions,"passwords are stored hashed with scrypt (salt:hash), never in clear text",High,test/security.test.js,Automated,PASS,2026-11-26
+TC-128,R18,Security,passwords and sessions,login is rate limited after repeated failures,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-129,R18,Security,passwords and sessions,a forged session cookie is ignored,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-130,R18,Security,data export,CSV export neutralises spreadsheet formula injection in text cells,High,test/security.test.js,Automated,PASS,2026-11-26
+TC-131,R19,Data integrity,money reconciles across the whole database,every order: total = subtotal + delivery fee,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-132,R19,Data integrity,money reconciles across the whole database,every order: subtotal = sum of its line totals,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-133,R19,Data integrity,money reconciles across the whole database,every line: unit price x qty = line total,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-134,R19,Data integrity,money reconciles across the whole database,every line: Swaad commission + maker share = line total (no rupee lost),High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-135,R19,Data integrity,money reconciles across the whole database,every order: commission_total and seller_total equal the sum of their lines,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-136,R19,Data integrity,money reconciles across the whole database,default commission is 25% of each line (rounded to whole rupees),High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-137,R19,Data integrity,money reconciles across the whole database,payout totals equal the maker shares they settled,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-138,R19,Data integrity,money reconciles across the whole database,only delivered lines are ever paid out,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-139,R19,Data integrity,business rules hold in the data,paid eSewa orders have a successful payment row for the same amount,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-140,R19,Data integrity,business rules hold in the data,delivered orders have a delivery timestamp; cancelled ones have a reason,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-141,R19,Data integrity,business rules hold in the data,reviews exist only from customers who received the product,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-142,R19,Data integrity,business rules hold in the data,every product belongs to an approved seller and has a valid category and positive price,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-143,R19,Data integrity,business rules hold in the data,"every seller has PAN (9 digits), registration number and a payout account",High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-144,R19,Data integrity,business rules hold in the data,all testimonials are dated on or after the 2020 launch,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-145,R19,Data integrity,business rules hold in the data,delivery districts are all real Nepal districts,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-146,R19,Data integrity,demo dataset shape,has the example Grapes Jam review thread with a Swaad Team reply,High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-147,R19,Data integrity,demo dataset shape,"customer base is realistic: many customers, a healthy but not 100% repeat rate",High,test/integrity.test.js,Automated,PASS,2026-11-26
+TC-148,R20,"Functional (manual, browser)",Browser walkthrough,"Home: hero slideshow rotates, categories, footer details",Medium,-,Manual,TO CONFIRM,
+TC-149,R20,"Functional (manual, browser)",Browser walkthrough,Footer contact + map shown only on the home page,Medium,-,Manual,TO CONFIRM,
+TC-150,R01,"Functional (manual, browser)",Browser walkthrough,"Shop: category filter, search, sort, veg filter",Medium,-,Manual,TO CONFIRM,
+TC-151,R02,"Functional (manual, browser)",Browser walkthrough,"Product modal shows full info, zoomable photo, reviews with replies, like/dislike",Medium,-,Manual,TO CONFIRM,
+TC-152,R03,"Functional (manual, browser)",Browser walkthrough,Logged-out visitor is sent to login when adding to cart or favouriting,Medium,-,Manual,TO CONFIRM,
+TC-153,R07,"Functional (manual, browser)",Browser walkthrough,"Customer: add to cart, favourite, cart badge, account hub tabs",Medium,-,Manual,TO CONFIRM,
+TC-154,R07,"Functional (manual, browser)",Browser walkthrough,"Customer settings: edit details, change photo",Medium,-,Manual,TO CONFIRM,
+TC-155,R08,"Functional (manual, browser)",Browser walkthrough,"Delivery form: validation, map-link parsing, date rules, gift note",High,-,Manual,TO CONFIRM,
+TC-156,R08,"Functional (manual, browser)",Browser walkthrough,Delivery form: browser geolocation fills the pin,High,-,Manual,TO CONFIRM,
+TC-157,R09,"Functional (manual, browser)",Browser walkthrough,"Full purchase with the eSewa gateway: pay, order confirmed, notification arrives",High,-,Manual,TO CONFIRM,
+TC-158,R09,"Functional (manual, browser)",Browser walkthrough,Cancelling the eSewa payment leaves the order unpaid and offers a retry,High,-,Manual,TO CONFIRM,
+TC-159,R11,"Functional (manual, browser)",Browser walkthrough,Cash on delivery order can be placed and cancelled,High,-,Manual,TO CONFIRM,
+TC-160,R13,"Functional (manual, browser)",Browser walkthrough,"Seller: dashboard, product stock toggle, orders to pack, earnings split",Medium,-,Manual,TO CONFIRM,
+TC-161,R13,"Functional (manual, browser)",Browser walkthrough,Seller can add a product and it shows in the shop,Medium,-,Manual,TO CONFIRM,
+TC-162,R15,"Functional (manual, browser)",Browser walkthrough,"Admin BI dashboard renders KPIs, insights and all charts",Medium,-,Manual,TO CONFIRM,
+TC-163,R14,"Functional (manual, browser)",Browser walkthrough,"Admin: orders workflow with the maker-packed rule, payouts and privacy",Medium,-,Manual,TO CONFIRM,
+TC-164,R16,"Functional (manual, browser)",Browser walkthrough,Admin edits testimonials (date included); the home page reflects it,Medium,-,Manual,TO CONFIRM,
+TC-165,R18,"Functional (manual, browser)",Browser walkthrough,Role guards: customer cannot open admin/seller pages; anonymous is sent to login,High,-,Manual,TO CONFIRM,
+TC-166,R06,"Functional (manual, browser)",Browser walkthrough,"Registration: customer and seller application forms, validation messages",Medium,-,Manual,TO CONFIRM,
+TC-167,R20,"Functional (manual, browser)",Browser walkthrough,Responsive: mobile layout has no horizontal scroll on key pages,Medium,-,Manual,TO CONFIRM,
+TC-168,R20,"Functional (manual, browser)",Browser walkthrough,"Accessibility basics: page language, labelled controls, unique ids, alt text",Medium,-,Manual,TO CONFIRM,
+TC-169,R20,"Functional (manual, browser)",Browser walkthrough,Missing product images fall back to a placeholder (no broken images),Medium,-,Manual,TO CONFIRM,
+TC-170,R20,Manual / UAT,Exploratory + acceptance,"Visual: hero slideshow uses the real 1-4.jpg, crossfades with zoom, progress bars advance  |  Steps: Open / and watch 20 s  |  Expected: Photos rotate every 5 s with smooth zoom; no flicker; pauses on hover",Medium,-,Manual,NOT RUN,
+TC-171,R20,Manual / UAT,Exploratory + acceptance,"Visual: category circles show pickles/jam/titaura/spread covers with teal ring  |  Steps: Open /, scroll to Our Services  |  Expected: 4 circles with the correct cover photos; hover lifts and zooms",Medium,-,Manual,NOT RUN,
+TC-172,R02,Manual / UAT,Exploratory + acceptance,"Every product image loads (no leaf placeholder) for all 52 products  |  Steps: Open /shop.html, scroll through all products  |  Expected: All product photos match their names; file-name case is correct",Medium,-,Manual,NOT RUN,
+TC-173,R20,Manual / UAT,Exploratory + acceptance,"Footer: date 2024, copyright line, tiny personal-project line and tools line on every page  |  Steps: Open each page, read the footer  |  Expected: Text matches the specification; contact details and map only on home",Medium,-,Manual,NOT RUN,
+TC-174,R20,Manual / UAT,Exploratory + acceptance,"Home footer phone/email/location are YOUR real details  |  Steps: Set CONTACT_* in .env, restart, open /  |  Expected: tel: and mailto: links work; map marker is correct",Medium,-,Manual,NOT RUN,
+TC-175,R09,Manual / UAT,Exploratory + acceptance,"eSewa sandbox end-to-end (needs internet + public BASE_URL)  |  Steps: Set PAYMENT_MODE=sandbox, order, pay with test ID 9806800001 / Nepal@123 / MPIN 1122  |  Expected: Redirect to eSewa, success returns to order page showing Paid",Medium,-,Manual,NOT RUN,
+TC-176,R09,Manual / UAT,Exploratory + acceptance,"eSewa sandbox: abandon payment at eSewa, then retry from the order page  |  Steps: Cancel on eSewa, open order, press Pay now  |  Expected: New transaction id, payment completes",Medium,-,Manual,NOT RUN,
+TC-177,R08,Manual / UAT,Exploratory + acceptance,Delivery form on a real phone: GPS pin accuracy and map link paste from the Google Maps app  |  Steps: Use Use my current location; paste a shared pin link  |  Expected: Pin shown on map preview; order stores coordinates,Medium,-,Manual,NOT RUN,
+TC-178,R12,Manual / UAT,Exploratory + acceptance,"Notification bell badge updates within 30 s after an admin changes order status (two browsers)  |  Steps: Customer in one window, admin in another  |  Expected: Customer badge increments; item opens the order",Medium,-,Manual,NOT RUN,
+TC-179,R20,Manual / UAT,Exploratory + acceptance,"Print invoice layout  |  Steps: Open an order, press Print invoice  |  Expected: Header, buttons hidden; items and totals readable on A4",Medium,-,Manual,NOT RUN,
+TC-180,R20,Manual / UAT,Exploratory + acceptance,"Browsers: Chrome, Edge, Firefox, Safari (latest)  |  Steps: Repeat smoke flow in each  |  Expected: No layout or functional differences",Medium,-,Manual,NOT RUN,
+TC-181,R20,Manual / UAT,Exploratory + acceptance,"Screen reader / keyboard-only: complete a purchase using Tab, Enter, Space, Esc  |  Steps: Navigate without a mouse  |  Expected: All controls reachable; focus visible; modal closes with Esc",Medium,-,Manual,NOT RUN,
+TC-182,R10,Manual / UAT,Exploratory + acceptance,"Reconcile one real order by hand: seller share + Swaad share = item totals; payout equals earnings  |  Steps: Place order, deliver, settle payout, compare in seller Earnings  |  Expected: Numbers agree to the rupee",Medium,-,Manual,NOT RUN,
+TC-183,R17,Manual / UAT,Exploratory + acceptance,"Admin cannot find any screen that shows a password hash, a profile photo editor or a payout account number  |  Steps: Walk every admin tab  |  Expected: None present",Medium,-,Manual,NOT RUN,
+TC-184,R20,Manual / UAT,Exploratory + acceptance,"Slow network (3G throttle): pages show skeletons, no layout jump, no console errors  |  Steps: Chrome DevTools throttling  |  Expected: Usable; images lazy-load",Medium,-,Manual,NOT RUN,
+TC-185,R18,Manual / UAT,Exploratory + acceptance,Run an automated scanner (e.g. OWASP ZAP baseline) against the demo site  |  Steps: ZAP baseline scan  |  Expected: No high-severity findings,Medium,-,Manual,NOT RUN,
+TC-186,R01,API (Postman),Public catalogue (no login),GET config,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-187,R01,API (Postman),Public catalogue (no login),GET all products,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-188,R01,API (Postman),Public catalogue (no login),GET products by category,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-189,R01,API (Postman),Public catalogue (no login),GET products search (q=jam),Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-190,R01,API (Postman),Public catalogue (no login),GET products veg only,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-191,R02,API (Postman),Public catalogue (no login),GET one product,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-192,R01,API (Postman),Public catalogue (no login),GET product that does not exist (negative),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-193,R01,API (Postman),Public catalogue (no login),GET categories,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-194,R17,API (Postman),Public catalogue (no login),GET makers (sellers),Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-195,R16,API (Postman),Public catalogue (no login),GET testimonials,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-196,R18,API (Postman),Public catalogue (no login),SQL-injection attempt in search is harmless (security),Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-197,R18,API (Postman),Access control while logged out (negative),Cart needs login,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-198,R18,API (Postman),Access control while logged out (negative),Orders need login,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-199,R18,API (Postman),Access control while logged out (negative),Admin users blocked,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-200,R18,API (Postman),Access control while logged out (negative),Seller dashboard blocked,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-201,R18,API (Postman),Access control while logged out (negative),Non-JSON POST rejected (CSRF guard),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-202,R05,API (Postman),Customer account,Register new customer,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-203,R05,API (Postman),Customer account,Register with duplicate phone is refused (negative),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-204,R05,API (Postman),Customer account,Register with bad phone is refused (negative),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-205,R05,API (Postman),Customer account,Login with wrong password (negative),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-206,R05,API (Postman),Customer account,Login,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-207,R05,API (Postman),Customer account,GET my profile,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-208,R03,API (Postman),Customer cart and order,Add product to cart,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-209,R03,API (Postman),Customer cart and order,Add non-existent product (negative),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-210,R03,API (Postman),Customer cart and order,Change quantity to 2,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-211,R03,API (Postman),Customer cart and order,Quantity above limit refused (negative),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-212,R03,API (Postman),Customer cart and order,GET cart,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-213,R03,API (Postman),Customer cart and order,Add to favourites,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-214,R11,API (Postman),Customer cart and order,Place order (cash on delivery),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-215,R08,API (Postman),Customer cart and order,Order with invalid mobile number refused (negative),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-216,R11,API (Postman),Customer cart and order,GET my orders,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-217,R11,API (Postman),Customer cart and order,GET one order,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-218,R11,API (Postman),Customer cart and order,Cancel order,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-219,R18,API (Postman),Role security (customer tries restricted areas),Customer blocked from admin users,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-220,R18,API (Postman),Role security (customer tries restricted areas),Customer blocked from seller dashboard,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-221,R18,API (Postman),Role security (customer tries restricted areas),Customer cannot send announcements,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-222,R18,API (Postman),Role security (customer tries restricted areas),Customer cannot create seller products,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-223,R18,API (Postman),Role security (customer tries restricted areas),Logout,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-224,R14,API (Postman),Admin,Admin login,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-225,R15,API (Postman),Admin,Admin BI dashboard data,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-226,R17,API (Postman),Admin,Admin users list (no password hashes),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-227,R17,API (Postman),Admin,Admin sellers list (account number hidden),High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-228,R14,API (Postman),Admin,Admin orders list,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-229,R14,API (Postman),Admin,Export orders as CSV,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-230,R14,API (Postman),Admin,Audit log,Medium,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-231,R14,API (Postman),Admin,Admin logout,High,qa/postman/Swaad.postman_collection.json,Automated,PASS,2026-12-05
+TC-232,R20,"Functional (manual, browser)",Release v3 changes,Theme: the moon/sun button switches light and dark on every page and the choice is remembered after refresh,High,-,Manual,PASS,2026-12-05
+TC-233,R20,"Functional (manual, browser)",Release v3 changes,"Dark theme: text is readable on cards, popup, tables and forms (no light-grey on white)",High,-,Manual,PASS,2026-12-05
+TC-234,R20,"Functional (manual, browser)",Release v3 changes,"Hero cover photos (1 to 4) show the whole picture, text inside is readable, no cropping",High,-,Manual,PASS,2026-12-05
+TC-235,R20,"Functional (manual, browser)",Release v3 changes,Product card and popup photos fit their box fully; popup photo is the same height as the description column,High,-,Manual,PASS,2026-12-05
+TC-236,R20,"Functional (manual, browser)",Release v3 changes,Meet our makers button on the home page opens makers.html and the makers list loads,Medium,-,Manual,PASS,2026-12-05
+TC-237,R20,"Functional (manual, browser)",Release v3 changes,"Customer favourites row: scrolls, rank badges show, each card opens the right product popup",Medium,-,Manual,PASS,2026-12-05
+TC-238,R20,"Functional (manual, browser)",Release v3 changes,Join the team: the three role buttons open an email to swaad.pkr@local.com with the right subject,Medium,-,Manual,PASS,2026-12-05
+TC-239,R20,"Functional (manual, browser)",Release v3 changes,"Footer: copyright line is largest, project line shows the skills, Built with line is smallest; spacing between lines is tight",Medium,-,Manual,PASS,2026-12-05
+TC-240,R20,"Functional (manual, browser)",Release v3 changes,"Footer contact: address near Kantipur Academy, Chauthe; email swaad.pkr@local.com; phone +977 9856026268; map pin is on the right place",High,-,Manual,PASS,2026-12-05
+TC-241,R20,"Functional (manual, browser)",Release v3 changes,"3D buttons: Add to cart, Shop now, pill buttons visibly press down when clicked, in both themes",Low,-,Manual,PASS,2026-12-05
+TC-242,R02,"Functional (manual, browser)",Release v3 changes,Ingredients shown in 5 random product popups exactly match the ingredients printed on the product picture,High,-,Manual,PASS,2026-12-05
+TC-243,R20,"Functional (manual, browser)",Release v3 changes,"Phone width (390 px): home, shop, popup and footer have no sideways scrolling",Medium,-,Manual,PASS,2026-12-05

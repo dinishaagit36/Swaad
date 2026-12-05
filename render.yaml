@@ -1,0 +1,26 @@
+# One-click deploy on Render (https://render.com): New > Blueprint > pick this repo.
+services:
+  - type: web
+    name: swaad
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/config
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DEMO_MODE            # seeds sample data + shows one-click demo logins (ideal for a portfolio demo)
+        value: "1"
+      - key: PAYMENT_MODE         # simulator = built-in demo gateway. Use "sandbox" for eSewa's real test environment.
+        value: simulator
+      - key: ADMIN_PASSWORD
+        generateValue: true       # Render creates a random admin password; see it in the Render dashboard
+      - key: CONTACT_PHONE
+        value: "+977 9856026268"
+      - key: CONTACT_EMAIL
+        value: swaad.pkr@local.com
+      - key: CONTACT_ADDRESS
+        value: "Near Kantipur Academy, Chauthe, Pokhara-14, Kaski, Nepal"
+      - key: CONTACT_LAT
+        value: "28.2405"           # change to your exact pin (see the map steps)
+      - key: CONTACT_LNG
+        value: "83.9905"

@@ -1,0 +1,93 @@
+{
+ "Koshi": [
+  "Taplejung",
+  "Panchthar",
+  "Ilam",
+  "Jhapa",
+  "Morang",
+  "Sunsari",
+  "Dhankuta",
+  "Terhathum",
+  "Sankhuwasabha",
+  "Bhojpur",
+  "Solukhumbu",
+  "Okhaldhunga",
+  "Khotang",
+  "Udayapur"
+ ],
+ "Madhesh": [
+  "Saptari",
+  "Siraha",
+  "Dhanusha",
+  "Mahottari",
+  "Sarlahi",
+  "Rautahat",
+  "Bara",
+  "Parsa"
+ ],
+ "Bagmati": [
+  "Sindhuli",
+  "Ramechhap",
+  "Dolakha",
+  "Sindhupalchok",
+  "Kavrepalanchok",
+  "Lalitpur",
+  "Bhaktapur",
+  "Kathmandu",
+  "Nuwakot",
+  "Rasuwa",
+  "Dhading",
+  "Makwanpur",
+  "Chitwan"
+ ],
+ "Gandaki": [
+  "Gorkha",
+  "Lamjung",
+  "Tanahun",
+  "Syangja",
+  "Kaski",
+  "Manang",
+  "Mustang",
+  "Myagdi",
+  "Parbat",
+  "Baglung",
+  "Nawalpur"
+ ],
+ "Lumbini": [
+  "Parasi",
+  "Rupandehi",
+  "Kapilvastu",
+  "Arghakhanchi",
+  "Gulmi",
+  "Palpa",
+  "Dang",
+  "Pyuthan",
+  "Rolpa",
+  "Eastern Rukum",
+  "Banke",
+  "Bardiya"
+ ],
+ "Karnali": [
+  "Western Rukum",
+  "Salyan",
+  "Surkhet",
+  "Dailekh",
+  "Jajarkot",
+  "Dolpa",
+  "Jumla",
+  "Kalikot",
+  "Mugu",
+  "Humla"
+ ],
+ "Sudurpashchim": [
+  "Bajura",
+  "Bajhang",
+  "Achham",
+  "Doti",
+  "Kailali",
+  "Kanchanpur",
+  "Dadeldhura",
+  "Baitadi",
+  "Darchula"
+ ]
+}

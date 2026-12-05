@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in or sign up | Swaad</title>
+<meta name="description" content="Log in to Swaad, create a customer account, or apply to sell your homemade products.">
+<link rel="icon" href="/assets/Logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<script src="/js/theme.js"></script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="header"></div>
+<main class="auth-wrap">
+  <aside class="auth-art" style="background-image:linear-gradient(rgba(0,60,55,.5),rgba(0,60,55,.8)),url('/assets/3.jpg')"><h2>स्वाद<br>Taste of home</h2><p>Order from home kitchens across Nepal, or open your own shop and let Swaad bring you the customers.</p></aside>
+  <section class="auth-card">
+    <div class="seg" role="tablist" id="seg"><button data-mode="login" class="active">Log in</button><button data-mode="customer">Sign up</button><button data-mode="seller">Become a seller</button></div>
+    <form id="loginForm" novalidate>
+      <h1 style="font-size:2rem">Welcome back</h1><div class="form-error" role="alert"></div>
+      <label class="field"><span>Phone number</span><input name="phone" inputmode="numeric" autocomplete="username" placeholder="e.g. 9800000000" required></label>
+      <label class="field"><span>Password</span><input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn block">Log in</button>
+      <div class="demo-box hidden" id="demo"><b>Portfolio demo</b><p class="muted" style="margin:.3em 0">One click to explore each role with sample data:</p><div class="btns" id="demoBtns"></div></div>
+    </form>
+    <form id="regForm" class="hidden" novalidate>
+      <h1 style="font-size:2rem" id="regTitle">Create your account</h1><div class="form-error" role="alert"></div>
+      <fieldset class="fieldset"><legend>About you</legend>
+        <div class="row c2"><label class="field"><span>Full name</span><input name="name" autocomplete="name" required></label><label class="field"><span>Mobile number</span><input name="phone" inputmode="numeric" placeholder="98XXXXXXXX" required></label></div>
+        <div class="row c2"><label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label><label class="field"><span>Gender</span><select name="gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option><option>Other</option></select></label></div>
+        <div class="row c2"><label class="field"><span>Date of birth</span><input name="dob" type="date"></label><span></span></div>
+        <div class="row c2"><label class="field"><span>Password</span><input name="password" type="password" autocomplete="new-password" minlength="8" required><small>At least 8 characters</small></label><label class="field"><span>Confirm password</span><input name="confirmPassword" type="password" autocomplete="new-password" required></label></div>
+      </fieldset>
+      <fieldset class="fieldset"><legend>Your address <small class="muted" style="font-weight:400">(optional, speeds up checkout)</small></legend>
+        <div class="row c2"><label class="field"><span>District</span><select name="district" id="rDistrict"></select></label><label class="field"><span>Province</span><input name="province" id="rProvince" readonly placeholder="Chosen from district"></label></div>
+        <div class="row c2"><label class="field"><span>Municipality / City</span><input name="municipality"></label><label class="field"><span>Ward no.</span><input name="ward" type="number" min="1" max="35"></label></div>
+        <label class="field"><span>Street / Tole</span><input name="address"></label>
+      </fieldset>
+      <div id="sellerOnly" class="hidden">
+        <fieldset class="fieldset"><legend>Your business</legend>
+          <div class="notice">Swaad reviews every seller application. You can list products as soon as you are approved. Swaad keeps <b class="rate">25%</b> of each sale; you receive the rest after delivery.</div>
+          <div class="row c2"><label class="field"><span>Business / kitchen name</span><input name="business_name" data-s required></label>
+            <label class="field"><span>Business type</span><select name="business_type"><option>Home kitchen (cottage industry)</option><option>Sole proprietorship</option><option>Private Limited</option><option>Cooperative</option></select></label></div>
+          <div class="row c2"><label class="field"><span>PAN number</span><input name="pan_no" inputmode="numeric" maxlength="9" placeholder="9 digits" data-s required></label><label class="field"><span>Registration number</span><input name="registration_no" data-s required placeholder="Company / cottage industry reg. no."></label></div>
+          <label class="field"><span>Registered address</span><input name="registered_address" data-s required placeholder="Ward, municipality, district"></label>
+          <div class="row c2"><label class="field"><span>Business phone</span><input name="contact_phone" data-s required></label><label class="field"><span>Business email</span><input name="contact_email" type="email" data-s required></label></div>
+          <div class="row c2"><label class="field"><span>Business district</span><select name="business_district" id="bDistrict" data-s></select></label><label class="field"><span>Website / social page (optional)</span><input name="website" placeholder="https://"></label></div>
+          <label class="field"><span>About your kitchen</span><textarea name="bio" maxlength="400" placeholder="Tell customers how your recipes began…"></textarea></label>
+        </fieldset>
+        <fieldset class="fieldset"><legend>Where should we pay you?</legend>
+          <div class="row c2"><label class="field"><span>Payout method</span><select name="payout_method"><option value="esewa">eSewa</option><option value="khalti">Khalti</option><option value="bank">Bank account</option></select></label><label class="field"><span>eSewa / Khalti number or bank account</span><input name="payout_account" data-s required><small>Kept private. Even Swaad admins cannot see it.</small></label></div>
+        </fieldset>
+      </div>
+      <input type="hidden" name="role" value="customer"><button class="btn block" id="regBtn">Create account</button>
+    </form>
+  </section>
+</main>
+<div id="footer"></div>
+<script src="/js/app.js"></script>
+<script src="/js/pages/login.js"></script>
+</body>
+</html>

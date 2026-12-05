@@ -1,0 +1,8 @@
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f2f9ee;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#1d2b1a}
+.box{width:min(420px,92vw);background:#fff;border-radius:14px;padding:26px;box-shadow:0 12px 40px rgba(60,120,40,.18);border-top:6px solid #60bb46}
+.logo{font-size:1.7rem;font-weight:800;color:#41a124}.logo small{font-size:.8rem;font-weight:600;color:#7a8a76;margin-left:6px}
+.warn{background:#fff8e1;border:1px solid #ffe082;border-radius:8px;padding:8px 10px;font-size:.82rem}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0}dt{color:#6b7a68}dd{margin:0;font-weight:600;word-break:break-all}.amt{font-size:1.3rem;color:#41a124}
+label{display:block;font-size:.85rem;margin:10px 0;color:#444}input{display:block;width:100%;box-sizing:border-box;padding:10px;border:1px solid #cfd8cc;border-radius:8px;margin-top:4px;background:#f7faf6}
+.row{display:flex;gap:10px;margin-top:16px}button{flex:1;padding:12px;border:0;border-radius:8px;font-weight:700;font-size:1rem;cursor:pointer}
+.pay{background:#60bb46;color:#fff}.cancel{background:#eceff1;color:#455a64}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swaad | Homemade pickles, jams, titaura and spreads from Nepal</title>
+<meta name="description" content="Swaad is a marketplace for homemade Nepali pickles, jams, titaura and spreads. Buy directly from home kitchens, delivered across Nepal. Since 2020.">
+<link rel="icon" href="/assets/Logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<script src="/js/theme.js"></script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="landing">
+<div id="header"></div>
+<main>
+<section class="hero" aria-label="Welcome">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Homemade · Pokhara · Since 2020</span>
+      <h1 id="heroTitle">Homemade flavours from our kitchens to your table</h1>
+      <p class="lead">Whether you're looking for tangy pickles with the perfect crunch or sweet, fruit-packed jams bursting with natural flavors, we've got something special for you!!</p>
+      <p class="quote">"Authentic recipes, from our kitchen to your table"</p>
+      <div class="cta"><a class="btn" href="/shop.html">Shop now →</a><a class="btn ghost" href="/login.html?mode=seller">Sell your recipes</a><a class="btn gold" href="/makers.html">Meet our makers</a></div>
+      <div class="stats" aria-label="Swaad in numbers"><div><b id="stProducts">0</b><span>homemade products</span></div><div><b id="stMakers">0</b><span>home kitchens</span></div><div><b id="stYears">0</b><span>years of flavour</span></div></div>
+    </div>
+    <div class="hero-art" id="heroArt" aria-roledescription="carousel" aria-label="Photos of our products">
+      <div class="slide fit active" style="--bg:url(/assets/1.jpg)"><img src="/assets/1.jpg" alt="Jars of homemade pickles" fetchpriority="high"></div>
+      <div class="slide fit" style="--bg:url(/assets/2.jpg)"><img src="/assets/2.jpg" alt="Pickles and preserves" loading="lazy"></div>
+      <div class="slide fit" style="--bg:url(/assets/3.jpg)"><img src="/assets/3.jpg" alt="Jars of jams and spices" loading="lazy"></div>
+      <div class="slide fit" style="--bg:url(/assets/4.jpg)"><img src="/assets/4.jpg" alt="Spices and ingredients" loading="lazy"></div>
+      <div class="hero-dots" id="heroDots"></div>
+    </div>
+  </div>
+</section>
+<div class="marquee" aria-hidden="true"><div><span>Pickles</span><span>Jams</span><span>Titaura</span><span>Spreads</span><span>Small batch</span><span>Home kitchens</span><span>Made in Pokhara</span><span>Delivered across Nepal</span></div></div>
+
+<section class="block" id="servicesSection"><div class="wrap">
+  <div class="sec-title reveal"><h2>Our Services</h2><p>Four families of flavour, each made in small batches by people who care about taste.</p></div>
+  <div class="services" id="services"></div>
+</div></section>
+
+<section class="block alt"><div class="wrap">
+  <div class="sec-title reveal"><h2>How Swaad works</h2><p>A marketplace between home kitchens and your doorstep. We handle payment, quality and delivery so makers can focus on cooking.</p></div>
+  <div class="steps">
+    <div class="step reveal"><div class="ico">👩‍🍳</div><h3>Makers list products</h3><p>Verified home kitchens (with PAN and registration) add their recipes and set their prices.</p></div>
+    <div class="step reveal"><div class="ico">🛒</div><h3>You order online</h3><p>Pick products, choose a delivery date and slot, and pay with eSewa or cash on delivery.</p></div>
+    <div class="step reveal"><div class="ico">📦</div><h3>Swaad packs and delivers</h3><p>Makers pack fresh, Swaad checks and delivers. Track every step with live notifications.</p></div>
+    <div class="step reveal"><div class="ico">⭐</div><h3>You review, makers earn</h3><p>Only real buyers can review. Makers are paid after delivery.</p></div>
+  </div>
+  <div class="split-card reveal"><div class="pie"><span id="makerShare">75%</span></div>
+    <div style="text-align:left;max-width:30em"><h3 style="margin-bottom:.2em">Fair for the people who cook</h3><p class="muted" style="margin:0">For every product sold, <b id="makerShare2">75%</b> goes straight to the maker. Swaad keeps <b id="swaadShare">25%</b> to run payments, packaging checks, delivery and support.</p></div></div>
+</div></section>
+
+<section class="fav-section"><div class="wrap">
+  <div class="sec-title reveal"><h2>Customer favourites</h2><p>The jars our customers keep coming back for.</p></div>
+  <div class="fav-row" id="featured" aria-label="Most-ordered products"></div>
+  <div class="fav-more"><a class="btn ghost small" href="/shop.html">See all products →</a></div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-title reveal"><h2>What our customers say</h2><p>Feedback about the Swaad service, since our first season in 2020.</p></div>
+  <div class="testi reveal" id="testi" aria-live="polite"></div><div class="testi-dots" id="testiDots"></div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap"><div class="cta-band reveal">
+  <div><h2>Cook something special?</h2><p>Open your own shop on Swaad: we bring the customers, payments and delivery. You keep 75% of every sale.</p></div>
+  <a class="btn gold" href="/login.html?mode=seller">Become a seller →</a></div></div></section>
+
+<section class="join" id="join"><div class="wrap"><div class="join-box reveal">
+  <div><h2>Join the Swaad team</h2><p>We are a small, growing team in Pokhara. Interested? Tap a role to send us a quick email.</p></div>
+  <div class="roles">
+    <a class="role" href="mailto:swaad.pkr@local.com?subject=Application%3A%20Operations%20Manager">👩‍💼 Operations Manager <small>Open</small></a>
+    <a class="role" href="mailto:swaad.pkr@local.com?subject=Application%3A%20Delivery%20Rider">🛵 Delivery Rider <small>Open</small></a>
+    <a class="role" href="mailto:swaad.pkr@local.com?subject=Application%3A%20Packaging%20Assistant">📦 Packaging Assistant <small>Open</small></a>
+  </div>
+</div></div></section>
+</main>
+<div id="footer"></div>
+<script src="/js/app.js"></script>
+<script src="/js/pages/home.js"></script>
+</body>
+</html>

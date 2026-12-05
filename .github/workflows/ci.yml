@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  api-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test            # 147 unit, API, business-rule, security and data-integrity tests, no dependencies to install
+  postman-api:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Start the app
+        run: |
+          PORT=3000 ADMIN_PHONE=9800000000 ADMIN_PASSWORD=admin123 PAYMENT_MODE=simulator nohup node server/index.js > server.log 2>&1 &
+          for i in $(seq 1 20); do curl -sf http://localhost:3000/api/config > /dev/null && break; sleep 1; done
+      - name: Run the Postman collection
+        run: npx --yes newman run qa/postman/Swaad.postman_collection.json

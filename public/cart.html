@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cart and delivery | Swaad</title>
+<meta name="description" content="Review your cart and enter delivery details.">
+<link rel="icon" href="/assets/Logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<script src="/js/theme.js"></script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="header"></div>
+<main class="wrap">
+  <div class="page-title"><h1>Your cart &amp; delivery</h1><a href="/shop.html" class="btn ghost small">← Continue shopping</a></div>
+  <div id="empty" class="card empty hidden"><div class="big">🛒</div><h2>Your cart is empty</h2><p>Find something tasty from our makers.</p><a class="btn" href="/shop.html">Browse products</a></div>
+  <div class="checkout hidden" id="checkout">
+    <form class="card dform" id="dform" novalidate>
+      <h2 class="form-title">Delivery Form</h2><div class="form-error" role="alert"></div>
+      <fieldset class="fieldset"><legend>Who is receiving?</legend>
+        <label class="field"><span>Customer Name:</span><input name="name" placeholder="Your full name" autocomplete="name" required></label>
+        <div class="row c2"><label class="field"><span>Phone Number:</span><input name="phone" inputmode="numeric" placeholder="e.g. 9800000000" autocomplete="tel" required></label>
+        <label class="field"><span>Alternate phone (optional):</span><input name="alt_phone" inputmode="tel" placeholder="Another number we can call"></label></div>
+      </fieldset>
+      <fieldset class="fieldset"><legend>Where should we deliver?</legend>
+        <div class="row c2"><label class="field"><span>District:</span><select name="district" id="district" required></select></label><label class="field"><span>Province:</span><input name="province" id="province" readonly placeholder="Chosen from district"></label></div>
+        <div class="row c2"><label class="field"><span>Municipality / City:</span><input name="municipality" placeholder="e.g. Pokhara" required></label><label class="field"><span>Ward no.:</span><input name="ward" type="number" min="1" max="35" placeholder="1 to 35"></label></div>
+        <label class="field"><span>Delivery Address:</span><textarea name="address" placeholder="Your full address: tole, street, house number" required></textarea></label>
+        <label class="field"><span>Nearest landmark:</span><input name="landmark" placeholder="e.g. opposite Bindhyabasini temple"></label>
+      </fieldset>
+      <fieldset class="fieldset"><legend>Pin your location <small class="muted" style="font-weight:400">(helps the rider find you)</small></legend>
+        <div class="geo-row"><button type="button" class="btn small" id="geoBtn">📍 Use my current location</button>
+          <a class="btn small ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/@28.2096,83.9856,13z">Find on Google Maps ↗</a><a class="btn small ghost" target="_blank" rel="noopener" href="https://www.openstreetmap.org/#map=13/28.2096/83.9856">Find on OpenStreetMap ↗</a></div>
+        <label class="field" style="margin-top:12px"><span>…or paste a map link:</span><div class="geo-row" style="flex-wrap:nowrap"><input name="map_url" id="mapUrl" placeholder="https://www.google.com/maps/@28.21,83.98,17z or  28.2096, 83.9856"><button type="button" class="btn small ghost" id="mapCheck">Check</button></div>
+          <small>Drop a pin on the map, tap Share, copy the full link and paste it here.</small></label>
+        <input type="hidden" name="lat" id="lat"><input type="hidden" name="lng" id="lng">
+        <div class="geo-status" id="geoStatus" role="status"></div><div class="mapbox" id="mapbox"><iframe title="Delivery location preview" id="mapFrame" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+      </fieldset>
+      <fieldset class="fieldset"><legend>When do you want it?</legend>
+        <div class="row c2"><label class="field"><span>Delivery date:</span><input type="date" name="delivery_date" id="ddate" required></label><div class="field"><span>Time slot:</span><div class="slots" id="slots"></div></div></div>
+        <div class="delivery-note" id="leadNote"></div>
+      </fieldset>
+      <fieldset class="fieldset"><legend>Extras</legend>
+        <label class="field"><span>Product Changes (optional):</span><textarea name="notes" placeholder="Mention any custom request, e.g. less sugar, extra spicy"></textarea></label>
+        <label class="field"><span>Delivery instructions (optional):</span><input name="delivery_instructions" placeholder="e.g. call at the gate, 2nd floor"></label>
+        <label class="check"><input type="checkbox" name="contactless"> <span>Contactless delivery: leave it at the door and message me</span></label>
+        <label class="check"><input type="checkbox" name="is_gift" id="isGift"> <span>🎁 This is a gift (add a note, price is hidden on the packing slip)</span></label>
+        <div id="giftBox" class="hidden"><div class="row c2"><label class="field"><span>Your name on the note:</span><input name="gift_from"></label><label class="field"><span>Gift message:</span><input name="gift_message" maxlength="200" placeholder="Happy birthday!"></label></div></div>
+        <label class="check"><input type="checkbox" name="save_address" checked> <span>Save this address to my profile for next time</span></label>
+      </fieldset>
+      <fieldset class="fieldset"><legend>Payment</legend>
+        <div class="paychoice"><label class="pay"><input type="radio" name="payment_method" value="esewa" checked><span class="esewa">eSewa</span><span>Pay online now <small class="muted" id="payMode"></small></span></label>
+        <label class="pay"><input type="radio" name="payment_method" value="cod"><span>💵</span><span>Cash on delivery</span></label></div>
+      </fieldset>
+      <button class="btn block" id="proceed" style="font-size:1.1rem;padding:15px;margin-top:10px;border-radius:14px">Proceed</button>
+    </form>
+    <aside class="card summary"><h3>Order summary</h3><div id="lines"></div><div id="totals"></div></aside>
+  </div>
+</main>
+<div id="footer"></div>
+<script src="/js/app.js"></script>
+<script src="/js/pages/cart.js"></script>
+</body>
+</html>
