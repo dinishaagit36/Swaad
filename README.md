@@ -46,10 +46,9 @@ Every product sale is split per line: **25% to Swaad, 75% to the maker** (rounde
 You need **Node.js 22.13 or newer** (`node -v`). There is **nothing to `npm install`**.
 
 ```bash
-# 1. put your images in public/assets/   (see public/assets/README.md)
-# 2. configure
+# 1. configure
 cp .env.example .env          # Windows: copy .env.example .env
-# 3. run with demo data and one-click demo logins
+# 2. run with demo data and one-click demo logins
 npm run demo                  # works on Windows, Mac and Linux
 ```
 Open **http://localhost:3000**.
